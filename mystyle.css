@@ -1,0 +1,19 @@
+body {
+    padding: 20px;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    color: purple;
+    background-color: #d8da3d;
+}
+
+h1 {
+    font-family: Helvetica, Geneva, Arial, sans-serif;
+}
+
+#result {
+    width: 200px;
+    height: 50px;
+    background: white;
+    border: 1px solid black;
+    padding: 10px;
+    margin-top: 20px;
+}

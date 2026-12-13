@@ -1,33 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My first styled page</title>
-    <link rel="stylesheet" href="mystyle1.css">
+    <meta charset="utf-8">
+    <title>ZZH's Website</title>
+    <link rel="stylesheet" href="mystyle.css">
+    <script src="script.js"></script>
 </head>
 
 <body>
-    <ul class="navbar">
-        <li><a href="https://courses.cuc.edu.cn/user/index#/">Home page</a></li>
-        <li><a href="https://www.cuc.edu.cn/">Musings</a></li>
-        <li><a href="https://i.cuc.edu.cn/Newstudent-portal/index.html#/">My town</a></li>
-        <li><a href="https://xsxk.cuc.edu.cn/xsxkapp/sys/xsxkapp/*default/index.do">Links</a></li>
-    </ul>
+    <h1>Welcome to ZZH's Website</h1>
+    <h2>My First Website</h2>
+    <p>Hello! Welcome to my personal website.</p>
+    <p>I hope you like it here.</p>
 
-    <h1>My first styled page</h1>
+    <h2>Guess the Number</h2>
+    <p>Guess a number from 1 to 20.</p>
 
-    <p>Welcome to my first web page!</p>
+    <form>
+        <input type="number" id="number">
+        <button type="button" onclick="checkNumber()">Guess</button>
 
-    <p>This is a simple website with colors, fonts,
-        and navigation links.</p>
-
-    <p>I am learning HTML and CSS.</p>
-
-    <address>Created by ZZH<br>
-        My personal website.</address>
-
+        <div id="result"></div>
 </body>
 
 </html>
